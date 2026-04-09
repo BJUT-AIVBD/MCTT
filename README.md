@@ -22,3 +22,6 @@ bash mctt.sh train detr3d --work_file ./work_files/mctt_detr3d
 bash mctt.sh train-dist detr3d 2 --work_file ./work_files/mctt_detr3d
 
 bash mctt.sh test detr3d /path/to/checkpoint.pth ./work_files/results --eval map
+
+# Note:
+Need to install an earlier version of mmdetection3d (0.1x) in the root directory
